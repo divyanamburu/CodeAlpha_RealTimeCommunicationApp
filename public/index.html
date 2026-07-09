@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Real-Time Communication App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📹 Real-Time Communication App</h1>
+
+<video id="localVideo" autoplay muted></video>
+<div class="buttons">
+    <button onclick="startVideo()">Start Camera</button>
+    <button onclick="stopVideo()">Stop Camera</button>
+    <button onclick="shareScreen()">Share Screen</button>
+    <button onclick="clearBoard()">Clear Whiteboard</button>
+</div>
+
+<h2>💬 Chat</h2>
+<input id="username" placeholder="Enter Username">
+<input id="msg" placeholder="Type message">
+<button onclick="sendMessage()">Send</button>
+
+<div id="chat"></div>
+
+<h2>🎨 Whiteboard</h2>
+
+<canvas id="board" width="700" height="300"></canvas>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+
+</body>
+</html>
